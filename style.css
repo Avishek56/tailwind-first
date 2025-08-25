@@ -1,0 +1,30 @@
+* {
+    font-family: "Montserrat", sans-serif;
+}
+/* section 3 here */
+ .sec-four-div-one{
+    height: 37rem;
+    width: 33rem;
+ }
+.sec-four-div-two{
+    height: 37rem;
+    width: 33rem;
+}
+ .img-woman{
+    height: 37rem;
+    width: 33rem;
+ }
+ /* section 5 here */
+ .sec-five-div-two{
+     height: 44rem;
+     background-color:#E9EBFF;
+ }
+.group-workout{
+    height: 44rem;
+    width: 65rem;
+}
+/* section six */
+.sec-six{
+    background-color: #8F99FB;
+    height: 30rem;
+}
